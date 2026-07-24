@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fade Out Image</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+      }
+
+      .chick-img {
+        width: 300px;
+        transition: opacity 1s ease;
+      }
+
+      .chick-img:hover {
+        opacity: 0.2;   //disappear with ratio 80%
+      }
+    </style>
+  </head>
+  <body>
+    <img src="chick.jpg" alt="chick" class="chick-img" />
+  </body>
+</html>
